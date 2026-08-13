@@ -1,0 +1,554 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <!-- =========================
+  EDIT HERE: FAVICON + TAB TITLE + SEO
+  ========================== -->
+  <link rel="icon" href="./assets/favicon.ico" type="image/x-icon" />
+  <title><!-- EDIT HERE: Tab title -->Acme Trading Websites</title>
+
+  <!-- EDIT HERE: Basic SEO -->
+  <meta name="description" content="Build fast, friendly websites for tradesmen—clear onboarding, a quick walkthrough, and no complicated jargon." />
+  <meta name="keywords" content="trades website, local business website, website walkthrough, onboarding form, VSL, simple marketing" />
+  <meta name="robots" content="index,follow" />
+
+  <!-- Open Graph (optional but helpful) -->
+  <meta property="og:title" content="Acme Trading Websites" />
+  <meta property="og:description" content="Have you heard enough? Get ready to move forward with a website that’s built for real people." />
+  <meta property="og:type" content="website" />
+
+  <link rel="stylesheet" href="./style.css" />
+</head>
+
+<body>
+  <!-- =========================
+  ACCESSIBILITY SKIP LINK
+  ========================== -->
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- =========================
+  HEADER + NAV (Desktop floating menu, mobile dropdown)
+  ========================== -->
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <!-- EDIT HERE: Logo / icon -->
+      <div class="brand">
+        <img class="brand-logo" src="./assets/logo.svg" alt="Company logo" loading="eager" />
+        <div class="brand-name">
+          <!-- EDIT HERE: Company name -->
+          <span class="brand-title">Your Company</span>
+          <span class="brand-subtitle">Websites for trades</span>
+        </div>
+      </div>
+
+      <!-- Desktop nav -->
+      <nav class="nav-desktop" aria-label="Primary navigation">
+        <button class="nav-btn" data-target="#samples">Samples</button>
+        <button class="nav-btn" data-target="#product">Product</button>
+        <button class="nav-btn" data-target="#testimonials">Testimonials</button>
+        <button class="nav-btn" data-target="#audience">Audience</button>
+        <button class="nav-btn" data-target="#about">About us</button>
+        <button class="nav-btn" data-target="#faq">FAQ</button>
+        <button class="nav-btn nav-btn-cta" data-target="#contact">Contact us</button>
+      </nav>
+
+      <!-- Mobile nav -->
+      <div class="nav-mobile">
+        <!-- 3 dashes -->
+        <button class="hamburger" id="hamburgerBtn" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+
+        <div class="mobile-dropdown" id="mobileDropdown" hidden>
+          <button class="nav-btn" data-target="#samples">Samples</button>
+          <button class="nav-btn" data-target="#product">Product</button>
+          <button class="nav-btn" data-target="#testimonials">Testimonials</button>
+          <button class="nav-btn" data-target="#audience">Audience</button>
+          <button class="nav-btn" data-target="#about">About us</button>
+          <button class="nav-btn" data-target="#faq">FAQ</button>
+          <button class="nav-btn nav-btn-cta" data-target="#contact">Contact us</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- =========================
+    HERO (Video background - desktop + mobile versions)
+    ========================== -->
+    <section class="hero" aria-label="Hero">
+      <div class="hero-media">
+        <!-- EDIT HERE: Choose your VERSIONS (desktop & mobile) -->
+        <!-- Option A: HTML5 video files (recommended for fast load if you host them) -->
+        <!-- Replace /assets/hero-desktop.mp4 and /assets/hero-mobile.mp4 with your files. -->
+        <video
+          class="hero-video hero-video-desktop"
+          autoplay
+          muted
+          loop
+          playsinline
+          preload="metadata"
+          data-hero
+          id="heroVideoDesktop"
+        >
+          <source src="./assets/hero-desktop.mp4" type="video/mp4" />
+        </video>
+
+        <video
+          class="hero-video hero-video-mobile"
+          autoplay
+          muted
+          loop
+          playsinline
+          preload="metadata"
+          data-hero
+          id="heroVideoMobile"
+        >
+          <source src="./assets/hero-mobile.mp4" type="video/mp4" />
+        </video>
+
+        <!-- Option B: If you prefer GIFs, you can swap to two <img> tags.
+             Keep the pause-on-scroll behavior off (GIFs can't be truly paused).
+             The code below keeps video-based behavior active. -->
+      </div>
+
+      <div class="hero-overlay"></div>
+
+      <div class="hero-content">
+        <h1 class="hero-h1">
+          <!-- EDIT HERE: Main hero headline -->
+          Websites built for real people—clear, fast, and done for you.
+        </h1>
+        <p class="hero-sub">
+          <!-- EDIT HERE: Supporting text -->
+          No complicated jargon. No games. Just a short onboarding, a quick walkthrough, and a site you can confidently use.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#product" data-scroll-link>
+            <!-- EDIT HERE -->
+            See what you get
+          </a>
+          <a class="btn btn-ghost" href="<!-- EDIT HERE: Your VSL link -->https://example.com/vsl" target="_self">
+            <!-- EDIT HERE -->
+            Learn more
+          </a>
+        </div>
+
+        <div class="hero-confidence">
+          <!-- Small “confidence” highlight (use sparingly per your spec) -->
+          <span class="badge badge-green">Built to be easy for 65+ users</span>
+          <span class="badge badge-green">Clear walkthrough included</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================
+    SAMPLES (two-row horizontal scroll tied to page scroll)
+    ========================== -->
+    <section class="samples" id="samples" data-section="samples">
+      <div class="section-wrap">
+        <h2 class="section-title">Samples</h2>
+        <p class="section-subtitle">
+          <!-- EDIT HERE -->
+          A quick look at the style and motion you can expect.
+        </p>
+
+        <div class="samples-stage">
+          <div class="samples-row row-1" data-row="1">
+            <div class="samples-track" id="samplesTrack1"></div>
+          </div>
+          <div class="samples-row row-2" data-row="2">
+            <div class="samples-track" id="samplesTrack2"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================
+    PRODUCT (alternating image + text features, 5 sections)
+    ========================== -->
+    <section class="product" id="product" data-section="product">
+      <div class="section-wrap">
+        <h2 class="section-title">Product</h2>
+        <p class="section-subtitle">
+          <!-- EDIT HERE -->
+          The process is simple, the visuals are polished, and everything is explained clearly.
+        </p>
+
+        <!-- Section 1 -->
+        <div class="feature feature-a">
+          <div class="feature-media">
+            <!-- EDIT HERE: feature image -->
+            <img src="./assets/feature-1.jpg" alt="Feature 1 image" loading="lazy" />
+          </div>
+          <div class="feature-text">
+            <h3 class="feature-h">Simple layout that’s easy to read</h3>
+            <p class="feature-sub">Clear buttons, readable type, and a clean flow from hero to FAQ.</p>
+
+            <ul class="emoji-list">
+              <li><span class="emoji">✅</span>Big readable sections</li>
+              <li><span class="emoji">✅</span>High-contrast design</li>
+              <li><span class="emoji">✅</span>Designed for thumb reach</li>
+              <li><span class="emoji">✅</span>Fast loading experience</li>
+            </ul>
+
+            <a class="btn btn-primary" href="<!-- EDIT HERE: Product link -->https://example.com/" target="_self">
+              <!-- EDIT HERE -->
+              Learn more
+            </a>
+          </div>
+        </div>
+
+        <!-- Section 2 -->
+        <div class="feature feature-b">
+          <div class="feature-media">
+            <img src="./assets/feature-2.jpg" alt="Feature 2 image" loading="lazy" />
+          </div>
+          <div class="feature-text">
+            <h3 class="feature-h">Short onboarding, then we build</h3>
+            <p class="feature-sub">A 5-minute form—then your website and systems are created for you.</p>
+
+            <ul class="emoji-list">
+              <li><span class="emoji">📝</span>Tell us what you need</li>
+              <li><span class="emoji">📌</span>We map the sections</li>
+              <li><span class="emoji">🧩</span>We set everything up</li>
+              <li><span class="emoji">🎥</span>Walkthrough included</li>
+            </ul>
+
+            <a class="btn btn-primary" href="<!-- EDIT HERE: Product link -->https://example.com/" target="_self">
+              Learn more
+            </a>
+          </div>
+        </div>
+
+        <!-- Section 3 -->
+        <div class="feature feature-a">
+          <div class="feature-media">
+            <img src="./assets/feature-3.jpg" alt="Feature 3 image" loading="lazy" />
+          </div>
+          <div class="feature-text">
+            <h3 class="feature-h">Trust-building sections included</h3>
+            <p class="feature-sub">Samples, testimonials, and FAQ—so visitors feel confident instantly.</p>
+
+            <ul class="emoji-list">
+              <li><span class="emoji">⭐</span>Testimonials you can customize</li>
+              <li><span class="emoji">📣</span>Strong call-to-action</li>
+              <li><span class="emoji">🧠</span>No confusion—just clarity</li>
+              <li><span class="emoji">🚀</span>Designed to convert</li>
+            </ul>
+
+            <a class="btn btn-primary" href="<!-- EDIT HERE: Product link -->https://example.com/" target="_self">
+              Learn more
+            </a>
+          </div>
+        </div>
+
+        <!-- Section 4 -->
+        <div class="feature feature-b">
+          <div class="feature-media">
+            <img src="./assets/feature-4.jpg" alt="Feature 4 image" loading="lazy" />
+          </div>
+          <div class="feature-text">
+            <h3 class="feature-h">Before & After you can explore</h3>
+            <p class="feature-sub">A centered drag interaction that helps people “get it” fast.</p>
+
+            <ul class="emoji-list">
+              <li><span class="emoji">👀</span>Drag to compare</li>
+              <li><span class="emoji">⚙️</span>Simple to understand</li>
+              <li><span class="emoji">🎯</span>Clear visual proof</li>
+              <li><span class="emoji">✅</span>Mobile-friendly</li>
+            </ul>
+
+            <a class="btn btn-primary" href="<!-- EDIT HERE: Product link -->https://example.com/" target="_self">
+              Learn more
+            </a>
+          </div>
+        </div>
+
+        <!-- Section 5 -->
+        <div class="feature feature-a">
+          <div class="feature-media">
+            <img src="./assets/feature-5.jpg" alt="Feature 5 image" loading="lazy" />
+          </div>
+          <div class="feature-text">
+            <h3 class="feature-h">Systems + walkthrough</h3>
+            <p class="feature-sub">Everything is explained in plain language—so you’re never guessing.</p>
+
+            <ul class="emoji-list">
+              <li><span class="emoji">📋</span>Simple setup instructions</li>
+              <li><span class="emoji">🗣️</span>Walkthrough so you can follow</li>
+              <li><span class="emoji">🔁</span>Everything organized</li>
+              <li><span class="emoji">🛠️</span>Support during transition</li>
+            </ul>
+
+            <a class="btn btn-primary" href="<!-- EDIT HERE: Product link -->https://example.com/" target="_self">
+              Learn more
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- =========================
+      BEFORE / AFTER (drag centered, with ticker + short-cta)
+      ========================== -->
+      <div class="before-after-wrap" data-section="before-after">
+        <div class="section-wrap">
+          <h2 class="ba-title">
+            <!-- EDIT HERE -->
+            Before & After
+          </h2>
+
+          <div class="ba-card">
+            <!-- Images are placeholders; replace with your own -->
+            <div class="ba-stage" id="baStage">
+              <img class="ba-img ba-img-back" src="./assets/before.jpg" alt="Before preview" loading="lazy" />
+              <div class="ba-img-front-wrap" id="baFrontWrap">
+                <img class="ba-img ba-img-front" src="./assets/after.jpg" alt="After preview" loading="lazy" />
+              </div>
+              <div class="ba-handle" id="baHandle" aria-hidden="true"></div>
+              <div class="ba-grip-hint">Drag</div>
+            </div>
+          </div>
+
+          <div class="ticker-block" aria-label="Scrolling ticker">
+            <!-- EDIT HERE: Ticker text -->
+            <div class="ticker" id="ticker">
+              <span class="ticker-item">Sample ticker text • Add your message here • </span>
+              <span class="ticker-item">Sample ticker text • Add your message here • </span>
+              <span class="ticker-item">Sample ticker text • Add your message here • </span>
+            </div>
+          </div>
+
+          <!-- EDIT HERE: CTA COPY + BUTTON -->
+          <section class="short-cta" aria-label="Short CTA">
+            <h3 class="short-cta-h">
+              Have you heard enough? Ready to move forward?
+            </h3>
+            <p class="short-cta-p">
+              The offer is sale-about-to-end—hit the button and watch the 3-minute VSL. You’ll see the whole thing visually, step-by-step.
+            </p>
+            <a class="btn btn-primary btn-lg" href="<!-- EDIT HERE: VSL landing page -->https://example.com/vsl" target="_self">
+              Learn more
+            </a>
+
+            <div class="short-cta-micro">
+              <span class="badge badge-green">Plain language</span>
+              <span class="badge badge-green">No pressure</span>
+              <span class="badge badge-green">Easy for 65+</span>
+            </div>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================
+    TESTIMONIALS (carousel: 12 pictures, text on right, 3 images visible)
+    ========================== -->
+    <section class="testimonials" id="testimonials" data-section="testimonials">
+      <div class="section-wrap">
+        <h2 class="section-title center">
+          The proof is in the pudding...
+          <br/>Let's see what our clients have to say
+        </h2>
+
+        <div class="carousel testimonial-carousel" id="testimonialCarousel">
+          <button class="carousel-btn prev" aria-label="Previous" type="button" disabled>‹</button>
+
+          <div class="carousel-viewport">
+            <div class="carousel-track" id="testimonialTrack">
+              <!-- JS will populate cards -->
+            </div>
+          </div>
+
+          <button class="carousel-btn next" aria-label="Next" type="button" disabled>›</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================
+    AUDIENCE (two-row looping carousels, opposite directions)
+    ========================== -->
+    <section class="audience" id="audience" data-section="audience">
+      <div class="section-wrap">
+        <h2 class="section-title center">Serving all these trades and more...</h2>
+
+        <div class="audience-carousels">
+          <div class="carousel audience-carousel" id="audienceTop">
+            <div class="carousel-viewport">
+              <div class="carousel-track" id="audienceTopTrack"></div>
+            </div>
+          </div>
+
+          <div class="carousel audience-carousel" id="audienceBottom">
+            <div class="carousel-viewport">
+              <div class="carousel-track" id="audienceBottomTrack"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================
+    ABOUT US
+    ========================== -->
+    <section class="about" id="about" data-section="about">
+      <div class="section-wrap">
+        <h2 class="section-title center">What working with us looks like...</h2>
+
+        <div class="about-grid">
+          <div class="about-item">
+            <div class="about-icon">▶</div>
+            <div class="about-text">
+              <strong>Watch the short video walkthrough — so you can see exactly what you get.</strong>
+            </div>
+          </div>
+
+          <div class="about-item">
+            <div class="about-icon">📝</div>
+            <div class="about-text">
+              <strong>Fill out the short onboarding form (about 5 minutes). Then we’ll begin building.</strong>
+            </div>
+          </div>
+
+          <div class="about-item">
+            <div class="about-icon">⏱</div>
+            <div class="about-text">
+              <strong>(3-5 days) We deliver your website & systems + a walkthrough so you’re not guessing.</strong>
+            </div>
+          </div>
+        </div>
+
+        <p class="about-sub">No complicated jargon. No games.</p>
+      </div>
+    </section>
+
+    <!-- =========================
+    FAQ (single open at a time)
+    ========================== -->
+    <section class="faq" id="faq" data-section="faq">
+      <div class="section-wrap">
+        <h2 class="section-title center">Frequently Asked Questions</h2>
+
+        <div class="faq-list" id="faqList">
+          <!-- FAQ Item 1 -->
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">
+              <!-- EDIT HERE -->
+              How long does it take?
+            </button>
+            <div class="faq-a">
+              <!-- EDIT HERE -->
+              Usually 3–5 days depending on details. You’ll get a clear timeline after onboarding.
+            </div>
+          </div>
+
+          <!-- FAQ Item 2 -->
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">
+              <!-- EDIT HERE -->
+              What if I’m not tech-friendly?
+            </button>
+            <div class="faq-a">
+              <!-- EDIT HERE -->
+              Everything is explained in plain language with a walkthrough—so you won’t be guessing.
+            </div>
+          </div>
+
+          <!-- FAQ Item 3 -->
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">
+              <!-- EDIT HERE -->
+              Can you match my brand colors and style?
+            </button>
+            <div class="faq-a">
+              <!-- EDIT HERE -->
+              Yes. We’ll adjust the design to fit your brand and keep the experience easy to read.
+            </div>
+          </div>
+
+          <!-- FAQ Item 4 -->
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">
+              <!-- EDIT HERE -->
+              Do I need to provide content right away?
+            </button>
+            <div class="faq-a">
+              <!-- EDIT HERE -->
+              You can start with what you have. We’ll guide you through what’s needed so it stays simple.
+            </div>
+          </div>
+
+          <!-- FAQ Item 5 -->
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">
+              <!-- EDIT HERE -->
+              What happens after delivery?
+            </button>
+            <div class="faq-a">
+              <!-- EDIT HERE -->
+              You’ll get a walkthrough and systems guidance so you know exactly what to do next.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================
+    CONTACT US (Short-CTA style + email button)
+    ========================== -->
+    <section class="contact" id="contact" data-section="contact">
+      <div class="section-wrap">
+        <h2 class="section-title center">Contact us</h2>
+
+        <section class="short-cta short-cta-alt" aria-label="Contact CTA">
+          <h3 class="short-cta-h">
+            Ready when you are—let’s get you moving forward.
+          </h3>
+          <p class="short-cta-p">
+            Click the button to watch the 3-minute walkthrough. Then send us your info—quick, simple, and clear.
+          </p>
+
+          <a class="btn btn-primary btn-lg" href="<!-- EDIT HERE: VSL landing page -->https://example.com/vsl" target="_self">
+            Learn more
+          </a>
+
+          <div class="short-cta-micro">
+            <span class="badge badge-green">Fast onboarding</span>
+            <span class="badge badge-green">Friendly explanations</span>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <!-- =========================
+    PLAIN FOOTER (logo left, email button right)
+    ========================== -->
+    <footer class="footer">
+      <div class="footer-inner section-wrap">
+        <div class="footer-brand">
+          <img class="footer-logo" src="./assets/logo.svg" alt="Company logo" loading="lazy" />
+        </div>
+
+        <div class="footer-actions">
+          <!-- EDIT HERE: email receiver -->
+          <a class="btn btn-primary" href="mailto:hello@yourcompany.com?subject=Website%20Request">
+            Contact us
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-small section-wrap">
+        <!-- EDIT HERE -->
+        © <span id="year"></span> Your Company. All rights reserved.
+      </div>
+    </footer>
+  </main>
+
+  <script src="./app.js"></script>
+</body>
+</html>
